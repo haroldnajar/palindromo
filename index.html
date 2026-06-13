@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Verificador de Palíndromos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app">
+        <header class="site-header">
+            <h1>Verificador de Palíndromos</h1>
+            <p class="subtitle">Diseño inspirado en Pinterest</p>
+        </header>
+
+        <main class="content">
+            <section class="card input-card">
+                <label for="textInput" class="label">Ingresa palabra o frase</label>
+                <div class="input-row">
+                    <input id="textInput" placeholder="Ej: Anita lava la tina" autocomplete="off">
+                    <button id="checkBtn" class="btn">Comprobar</button>
+                </div>
+                <div id="result" class="result">—</div>
+            </section>
+
+            <section class="card examples">
+                <h2>Ejemplos rápidos</h2>
+                <div class="tiles">
+                    <div class="tile">ana — <span class="ok">true</span></div>
+                    <div class="tile">reconocer — <span class="ok">true</span></div>
+                    <div class="tile">palabra — <span class="ko">false</span></div>
+                    <div class="tile">A man, a plan, a canal: Panama — <span class="ok">true</span></div>
+                    <div class="tile">hola — <span class="ko">false</span></div>
+                    <div class="tile">Anita lava la tina — <span class="ok">true</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer"><a class="footer-link-camo" href="http://youtube.com/watch?v=dQw4w9WgXcQ"
+                target="_blank" rel="noopener noreferrer">documentacion</a></footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
