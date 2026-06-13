@@ -12,6 +12,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const input = document.getElementById('textInput');
     const btn = document.getElementById('checkBtn');
     const res = document.getElementById('result');
+    const themeToggle = document.getElementById('themeToggle');
+
+    function setTheme(dark) {
+        if (dark) document.body.classList.add('dark');
+        else document.body.classList.remove('dark');
+        if (themeToggle) themeToggle.textContent = dark ? '☀️' : '🌙';
+        try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) { }
+    }
+
+    // initialize theme from localStorage (if available)
+    try {
+        const saved = localStorage.getItem('theme');
+        setTheme(saved === 'dark');
+    } catch (e) { }
+
+    if (themeToggle) themeToggle.addEventListener('click', () => {
+        setTheme(!document.body.classList.contains('dark'));
+    });
 
     function show(v) {
         res.textContent = v ? 'true' : 'false';
