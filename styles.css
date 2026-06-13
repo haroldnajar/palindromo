@@ -165,6 +165,56 @@ input#textInput {
     color: var(--accent)
 }
 
+/* Android / touch device tweaks */
+@media (pointer:coarse) {
+    input#textInput {
+        padding: 16px;
+        font-size: 18px
+    }
+
+    .btn {
+        padding: 14px 16px;
+        font-size: 17px;
+        border-radius: 14px
+    }
+
+    .tile {
+        padding: 16px;
+        font-size: 16px
+    }
+}
+
+/* Floating Action Button for mobile (visible on small/touch screens) */
+.fab {
+    position: fixed;
+    right: 16px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(230, 0, 35, .24);
+    font-weight: 700;
+    z-index: 60;
+    transition: transform .12s ease, box-shadow .12s ease
+}
+
+.fab:active {
+    transform: scale(.96)
+}
+
+@media(min-width:481px) {
+    .fab {
+        display: none
+    }
+}
+
+
 @media (max-width:700px) {
     .tiles {
         column-count: 2
